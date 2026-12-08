@@ -1,0 +1,6 @@
+{
+  "name": "Cityscape Sewa Physiotherapy, Massage & Chiropractor Clinic",
+  "description": "Personalized physiotherapy, chiropractic care, massage therapy, acupuncture, and registered dietitian services in Cityscape, Northeast Calgary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
